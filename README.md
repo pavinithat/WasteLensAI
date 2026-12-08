@@ -226,5 +226,5 @@ B.Tech – Artificial Intelligence and Data Science
 
 SNS College of Technology
 
-- GitHub: Add your GitHub profile link
-- LinkedIn:
+- GitHub: https://github.com/pavinithat
+- 
