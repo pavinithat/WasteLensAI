@@ -1,0 +1,207 @@
+Category,Location,Quantity,Waste_Description,Color,Source,Condition
+Plastic,coimbatore,50.0,Plastic water bottle,Transparent,Household,Used
+Paper,salem,100.0,Old newspapers,White,Office,Dry
+Glass,erode,250.0,Glass beverage bottles,Green,Household,Reusable
+Electronic Waste,sathy,200.0,Old electronic components,Black,Office,Damaged
+Medical Waste,puliampatti,250.0,Used medical packaging,White,Healthcare,Dry
+Food Waste,trichy,350.0,Vegetable leftovers,Brown,Household,Rotten
+Plastic,salem,80.0,Plastic food containers,Transparent,Restaurant,Used
+Paper,coimbatore,75.0,Cardboard boxes,Brown,Shop,Dry
+Glass,erode,115.0,Glass jars,Transparent,Household,Broken
+Medical Waste,trichy,59.0,Used medical gloves,Blue,Healthcare,Used
+Food Waste,ooty,150.0,Fruit peels,Brown,Restaurant,Rotten
+Electronic Waste,salem,450.0,Discarded computer parts,Black,Office,Damaged
+Plastic,banglore,215.0,Plastic packaging,White,Shop,Used
+Glass,chennai,214.0,Glass beverage jars,Green,Restaurant,Broken
+Paper,trichy,110.0,Old notebooks,White,School,Dry
+Electronic Waste,salem,125.0,Old computer cables,Black,Office,Damaged
+Wire,trichy,312.0,Copper electrical wires,Red,Industry,Used
+Glass,chennai,215.0,Glass bottles,Transparent,Household,Reusable
+Paper,ooty,100.0,Cardboard paper,Brown,Shop,Dry
+Medical Waste,banglore,80.0,Medical packaging waste,White,Healthcare,Used
+Wire,chennai,76.0,Copper electrical wire,Red,Industry,Used
+Electronic Waste,coimbatore,190.0,Discarded electronic circuit boards,Green,Office,Damaged
+Paper,Mettupalayam,59.8,Old paper sheets,White,School,Dry
+Plastic,Avinashi,62.6,Plastic packaging bags,White,Shop,Used
+Plastic,Saravanampatti,32.7,Plastic water containers,Blue,Household,Used
+Medical Waste,Ooty,12.2,Used medical cotton,White,Healthcare,Used
+Plastic,Pollachi,68.2,Plastic food wrappers,Transparent,Restaurant,Used
+Electronic Waste,Mettupalayam,22.3,Old electronic cables,Black,Office,Damaged
+Wire,Ganapathy,23.3,Electrical copper wire,Red,Industry,Used
+Food Waste,Erode,49.7,Vegetable scraps,Brown,Restaurant,Rotten
+Wire,Mettupalayam,11.7,Electrical connecting wires,Black,Industry,Damaged
+Glass,Mettupalayam,37.4,Glass beverage bottles,Green,Household,Broken
+Wire,Erode,21.2,Insulated electrical wire,Black,Industry,Used
+Electronic Waste,Bangalore,21.3,Discarded electronic chips,Green,Office,Damaged
+Paper,Coimbatore,5.1,Used notebook paper,White,School,Dry
+Glass,Karur,48.4,Glass storage jars,Transparent,Household,Reusable
+Food Waste,Coimbatore,56.5,Food leftovers,Brown,Household,Rotten
+Electronic Waste,Sathy,9.4,Old electronic components,Black,Office,Damaged
+Paper,Ooty,52.8,Old newspapers,White,Household,Dry
+Wire,Avinashi,9.7,Electrical copper cables,Red,Industry,Used
+Food Waste,Ganapathy,61.4,Fruit and vegetable peels,Brown,Restaurant,Rotten
+Medical Waste,Ooty,14.4,Used medical gloves,Blue,Healthcare,Used
+Glass,Saravanampatti,51.7,Glass beverage containers,Transparent,Household,Reusable
+Glass,Sathy,17.4,Discarded glass bottles,Green,Shop,Broken
+Food Waste,Sathy,22.0,Vegetable leftovers,Brown,Household,Rotten
+Paper,Karur,60.4,Cardboard sheets,Brown,Shop,Dry
+Electronic Waste,Avinashi,32.8,Discarded computer parts,Black,Office,Damaged
+Wire,Sathy,31.5,Electrical wiring cables,Red,Industry,Used
+Wire,Salem,32.7,Old insulated wires,Black,Industry,Damaged
+Electronic Waste,Bangalore,7.8,Electronic circuit components,Green,Office,Damaged
+Paper,Ooty,52.9,Old newspaper sheets,White,Household,Dry
+Wire,Chennai,24.3,Electrical copper wires,Red,Industry,Used
+Wire,Karur,2.3,Insulated electrical cables,Black,Industry,Damaged
+Electronic Waste,Salem,17.6,Discarded electronic circuit boards,Green,Office,Damaged
+Glass,Karur,32.4,Glass storage bottles,Transparent,Household,Broken
+Paper,Ganapathy,57.7,Used cardboard boxes,Brown,Shop,Dry
+Medical Waste,Tiruppur,1.4,Used medical cotton,White,Healthcare,Used
+Food Waste,Sathy,53.8,Vegetable leftovers,Brown,Household,Rotten
+Paper,Mettupalayam,44.5,Old notebook papers,White,School,Dry
+Glass,Pollachi,13.8,Glass beverage bottles,Green,Household,Broken
+Food Waste,Coimbatore,66.8,Fruit peels,Brown,Restaurant,Rotten
+Electronic Waste,Avinashi,21.5,Discarded computer components,Black,Office,Damaged
+Medical Waste,Sathy,4.1,Used medical gloves,Blue,Healthcare,Used
+Plastic,Chennai,59.2,Plastic water containers,Transparent,Household,Used
+Wire,Chennai,1.5,Electrical connecting wires,Red,Industry,Used
+Glass,Erode,31.0,Glass jars,Green,Household,Reusable
+Wire,Mettupalayam,34.3,Insulated copper wires,Black,Industry,Used
+Wire,Ganapathy,22.4,Electrical wiring cables,Red,Industry,Damaged
+Glass,Coimbatore,6.9,Discarded glass bottles,Transparent,Shop,Broken
+Medical Waste,Bangalore,13.1,Used medical packaging,White,Healthcare,Used
+Medical Waste,Coimbatore,3.0,Medical cotton waste,White,Healthcare,Used
+Plastic,Ooty,36.7,Plastic packaging containers,Blue,Shop,Used
+Paper,Saravanampatti,35.4,Old printed papers,White,Office,Dry
+Wire,Karur,29.5,Electrical copper cables,Red,Industry,Used
+Paper,Ooty,31.9,Cardboard paper sheets,Brown,Shop,Dry
+Paper,Mettupalayam,29.9,Old newspaper sheets,White,Household,Dry
+Wire,Sathy,18.0,Discarded electrical wires,Black,Industry,Damaged
+Plastic,Salem,6.9,Plastic food wrappers,White,Restaurant,Used
+Wire,Chennai,4.2,Insulated electrical cables,Black,Industry,Used
+Electronic Waste,Salem,19.2,Old electronic components,Black,Office,Damaged
+Food Waste,Salem,37.4,Vegetable and fruit leftovers,Brown,Household,Rotten
+Plastic,Karur,70.7,Plastic packaging containers,White,Shop,Used
+Wire,Chennai,11.1,Electrical copper wires,Red,Industry,Used
+Plastic,Ganapathy,41.8,Plastic food containers,Transparent,Restaurant,Used
+Food Waste,Chennai,20.4,Discarded food scraps,Brown,Restaurant,Rotten
+Wire,Tiruppur,9.9,Insulated electrical cables,Black,Industry,Damaged
+Food Waste,Erode,7.2,Fruit peels and vegetable scraps,Brown,Household,Rotten
+Electronic Waste,Karur,28.9,Discarded electronic circuit boards,Green,Office,Damaged
+Food Waste,Mettupalayam,30.1,Vegetable leftovers,Brown,Household,Rotten
+Paper,Chennai,41.9,Old newspapers and paper sheets,White,Office,Dry
+Glass,Saravanampatti,43.6,Glass beverage bottles,Green,Household,Reusable
+Wire,Avinashi,16.5,Electrical connecting wires,Red,Industry,Used
+Wire,Coimbatore,2.9,Discarded copper electrical wire,Black,Industry,Damaged
+Wire,Pollachi,11.7,Insulated electrical cables,Black,Industry,Used
+Plastic,Avinashi,61.3,Plastic packaging bags,White,Shop,Used
+Medical Waste,Chennai,8.1,Used medical cotton and gloves,White,Healthcare,Used
+Food Waste,Coimbatore,73.6,Food leftovers and vegetable scraps,Brown,Restaurant,Rotten
+Food Waste,Salem,56.4,Fruit peels and food leftovers,Brown,Household,Rotten
+Food Waste,Chennai,16.2,Discarded vegetable scraps,Brown,Restaurant,Rotten
+Medical Waste,Pollachi,18.7,Used medical packaging,White,Healthcare,Used
+Electronic Waste,Ganapathy,22.7,Old electronic components,Black,Office,Damaged
+Glass,Tiruppur,43.5,Glass storage jars,Transparent,Household,Reusable
+Electronic Waste,Pollachi,30.3,Discarded computer components,Black,Office,Damaged
+Paper,Avinashi,54.2,Used cardboard sheets,Brown,Shop,Dry
+Electronic Waste,Ooty,5.7,Old electronic circuit parts,Green,Office,Damaged
+Medical Waste,Avinashi,3.8,Used medical gloves,Blue,Healthcare,Used
+Electronic Waste,Chennai,38.2,Discarded electronic cables,Black,Office,Damaged
+Glass,Mettupalayam,9.8,Broken glass bottles,Transparent,Household,Broken
+Food Waste,Avinashi,16.9,Vegetable and fruit peels,Brown,Household,Rotten
+Glass,Chennai,25.2,Glass beverage containers,Green,Restaurant,Broken
+Glass,Ganapathy,50.1,Glass storage bottles,Transparent,Household,Reusable
+Wire,Saravanampatti,25.3,Electrical copper wires,Red,Industry,Used
+Plastic,Bangalore,65.4,Plastic packaging containers,White,Shop,Used
+Medical Waste,Pollachi,4.8,Used medical cotton,White,Healthcare,Used
+Medical Waste,Erode,13.1,Used medical gloves,Blue,Healthcare,Used
+Wire,Avinashi,28.2,Insulated electrical cables,Black,Industry,Damaged
+Paper,Ooty,34.8,Old newspaper sheets,White,Household,Dry
+Electronic Waste,Sathy,34.1,Discarded electronic circuit boards,Green,Office,Damaged
+Wire,Bangalore,10.8,Electrical connecting wires,Red,Industry,Used
+Medical Waste,Erode,7.8,Used medical packaging,White,Healthcare,Used
+Medical Waste,Chennai,10.2,Medical cotton waste,White,Healthcare,Used
+Glass,Ooty,50.6,Glass beverage bottles,Green,Household,Reusable
+Food Waste,Bangalore,18.2,Fruit and vegetable leftovers,Brown,Household,Rotten
+Plastic,Bangalore,20.8,Plastic food containers,Transparent,Restaurant,Used
+Plastic,Saravanampatti,43.5,Plastic water bottles,Blue,Household,Used
+Paper,Salem,55.4,Old cardboard sheets,Brown,Shop,Dry
+Wire,Pollachi,20.6,Insulated copper wires,Black,Industry,Used
+Food Waste,Bangalore,44.5,Discarded food scraps,Brown,Restaurant,Rotten
+Plastic,Salem,26.6,Plastic packaging bags,White,Shop,Used
+Glass,Chennai,36.4,Glass beverage jars,Transparent,Household,Broken
+Plastic,Chennai,36.9,Plastic containers,Blue,Household,Used
+Food Waste,Pollachi,76.7,Vegetable and fruit peels,Brown,Restaurant,Rotten
+Medical Waste,Tiruppur,3.6,Used medical gloves,Blue,Healthcare,Used
+Plastic,Ooty,23.0,Plastic food wrappers,White,Shop,Used
+Paper,Salem,37.0,Old notebook papers,White,School,Dry
+Medical Waste,Ganapathy,14.4,Used medical packaging,White,Healthcare,Used
+Plastic,Chennai,29.0,Plastic beverage bottles,Transparent,Household,Used
+Medical Waste,Coimbatore,10.5,Medical cotton waste,White,Healthcare,Used
+Glass,Sathy,28.1,Discarded glass bottles,Green,Household,Broken
+Wire,Mettupalayam,11.8,Electrical copper cables,Red,Industry,Used
+Medical Waste,Coimbatore,9.3,Used medical cotton,White,Healthcare,Used
+Wire,Coimbatore,10.6,Insulated electrical wires,Black,Industry,Used
+Glass,Pollachi,15.7,Glass beverage bottles,Green,Household,Broken
+Plastic,Salem,31.1,Plastic packaging containers,White,Shop,Used
+Medical Waste,Avinashi,13.0,Used medical gloves,Blue,Healthcare,Used
+Plastic,Karur,51.6,Plastic water containers,Blue,Household,Used
+Plastic,Tiruppur,70.7,Plastic packaging bags,White,Shop,Used
+Plastic,Chennai,46.8,Plastic beverage bottles,Transparent,Household,Used
+Glass,Ooty,21.6,Glass storage jars,Transparent,Household,Reusable
+Glass,Coimbatore,18.6,Discarded glass bottles,Green,Shop,Broken
+Paper,Pollachi,18.6,Old newspaper sheets,White,Household,Dry
+Plastic,Avinashi,63.0,Plastic food containers,Transparent,Restaurant,Used
+Paper,Ooty,44.8,Cardboard paper sheets,Brown,Shop,Dry
+Food Waste,Mettupalayam,59.9,Vegetable and fruit leftovers,Brown,Household,Rotten
+Medical Waste,Pollachi,8.3,Used medical packaging,White,Healthcare,Used
+Electronic Waste,Mettupalayam,12.9,Discarded electronic components,Black,Office,Damaged
+Plastic,Chennai,71.3,Plastic packaging materials,White,Shop,Used
+Electronic Waste,Salem,23.0,Old computer components,Black,Office,Damaged
+Wire,Saravanampatti,28.3,Electrical copper cables,Red,Industry,Used
+Paper,Avinashi,4.6,Used notebook paper,White,School,Dry
+Food Waste,Ganapathy,57.7,Fruit peels and vegetable scraps,Brown,Restaurant,Rotten
+Glass,Ooty,32.8,Glass beverage containers,Green,Household,Reusable
+Electronic Waste,Tiruppur,14.7,Discarded electronic circuit boards,Green,Office,Damaged
+Glass,Avinashi,12.5,Broken glass jars,Transparent,Household,Broken
+Glass,Sathy,6.4,Glass beverage bottles,Green,Household,Broken
+Paper,Erode,55.7,Old cardboard boxes,Brown,Shop,Dry
+Food Waste,Karur,66.5,Discarded food leftovers,Brown,Restaurant,Rotten
+Plastic,Salem,66.3,Plastic water bottles,Blue,Household,Used
+Food Waste,Ganapathy,33.7,Vegetable leftovers,Brown,Household,Rotten
+Glass,Tiruppur,53.3,Glass storage bottles,Transparent,Household,
+Food Waste,Mettupalayam,67.9,Vegetable and fruit leftovers,Brown,Household,Rotten
+Glass,Karur,9.0,Broken glass containers,Transparent,Household,Broken
+Medical Waste,Bangalore,13.8,Used medical gloves,Blue,Healthcare,Used
+Paper,Sathy,6.0,Old paper sheets,White,School,Dry
+Food Waste,Sathy,6.1,Fruit peels and food scraps,Brown,Household,Rotten
+Plastic,Pollachi,42.4,Plastic food containers,Transparent,Restaurant,Used
+Food Waste,Bangalore,10.3,Discarded vegetable scraps,Brown,Household,Rotten
+Food Waste,Tiruppur,54.6,Food leftovers and fruit peels,Brown,Restaurant,Rotten
+Electronic Waste,Coimbatore,38.2,Discarded electronic components,Black,Office,Damaged
+Electronic Waste,Coimbatore,14.7,Old electronic circuit boards,Green,Office,Damaged
+Medical Waste,Avinashi,18.9,Used medical packaging,White,Healthcare,Used
+Medical Waste,Ooty,6.9,Used medical cotton,White,Healthcare,Used
+Plastic,Ooty,5.9,Plastic packaging wrappers,White,Shop,Used
+Electronic Waste,Chennai,31.5,Discarded computer components,Black,Office,Damaged
+Glass,Salem,37.4,Glass beverage bottles,Green,Household,Reusable
+Electronic Waste,Coimbatore,30.6,Old electronic cables,Black,Office,Damaged
+Paper,Ooty,25.3,Old newspaper sheets,White,Household,Dry
+Electronic Waste,Ganapathy,8.1,Discarded electronic circuit boards,Green,Office,Damaged
+Plastic,Mettupalayam,63.8,Plastic water containers,Blue,Household,Used
+Plastic,Mettupalayam,71.8,Plastic packaging bags,White,Shop,Used
+Paper,Erode,50.5,Cardboard paper sheets,Brown,Shop,Dry
+Glass,Sathy,40.6,Glass storage jars,Transparent,Household,Reusable
+Electronic Waste,Ganapathy,23.3,Discarded electronic components,Black,Office,Damaged
+Food Waste,Salem,79.7,Vegetable and fruit leftovers,Brown,Restaurant,Rotten
+Glass,Chennai,34.9,Glass beverage containers,Green,Household,Broken
+Plastic,Saravanampatti,58.7,Plastic packaging containers,White,Shop,Used
+Paper,Saravanampatti,60.6,Old cardboard sheets,Brown,Shop,Dry
+Food Waste,Pollachi,7.7,Discarded food scraps,Brown,Household,Rotten
+Plastic,Karur,11.1,Plastic food wrappers,Transparent,Restaurant,Used
+Medical Waste,Karur,10.6,Used medical packaging,White,Healthcare,
+Electronic Waste,Ooty,20.4,Discarded electronic circuit boards,Green,Office,Damaged
+Paper,Karur,29.6,Old newspaper sheets,White,Household,Dry
+Medical Waste,Mettupalayam,12.7,Used medical cotton,White,Healthcare,Used
+Wire,Erode,1.8,Insulated electrical wires,Black,Industry,Damaged
+Paper,Tiruppur,32.9,Cardboard paper sheets,Brown,Shop,Dry
+Paper,Ganapathy,34.1,Old notebook papers,White,School,Dry
